@@ -15,3 +15,6 @@
 
 final version of ili9341 display case for iot project. V3 with m3 screw and m16x2 cable gland placeholders <br>
 <img src="https://github.com/happla/pcbs/blob/main/enclosure/ili9341case/v3/displaycasev3.png" alt="ili9341casev3" width="100">
+<br>
+Temperature sensor case with a snap in lid and a hole for wires to go through. 50x50 mm
+<img src="https://github.com/happla/pcbs/blob/main/enclosure/tempsensorcase/sensorcase.JPG" alt="tempsensorcase" width="100">
