@@ -4,6 +4,11 @@
 <br>
 <img src="https://raw.githubusercontent.com/happla/pcbs/main/xiaobreakout/picture.png" alt="Esp32-c3-dev-board" width="100">
 
+[ESP32-S3-dev-board UPCOMING]
+()
+<br>
+<img src="" alt="esp32-s3-dev-board" width="100">
+
 # enclosure
 
 ## Links : 
